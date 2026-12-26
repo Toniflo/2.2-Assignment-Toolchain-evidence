@@ -1,0 +1,22 @@
+# Environment variables & secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Hardhat build outputs
+cache/
+artifacts/
+typechain-types/
+coverage/
+
+# OS & logs
+*.log
+.DS_Store
+Thumbs.db
+
+# Intermediate report HTML (keep final PDF)
+report.html
+
